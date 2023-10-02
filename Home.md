@@ -9,7 +9,7 @@ Nesta pagina WIKI tem como objetivo mostrar  com pormenor o desenvolvimento do n
 
 Este projeto consiste em 7 sprints:
 
-* **Sprint_01**: [Project Vision]
+* **Sprint_01**: [Project Vision](https://github.com/pedro28rei/repo_M05/wiki/Sprint01)
 * **Sprint_02**: [Business processes]
 * **Sprint_03**: [Requirements]
 * **Sprint_04**: [Architecture]
