@@ -2,8 +2,8 @@
 
 
 
-Reparações ao domicílio
-----------------------------------------------------------------------------------
+# Reparações ao domicílio #
+
 
 O objetivo desta pagina wiki é mostrar  com pormenor o desenvolvimento do nosso projeto para unidade curricular de Análise e Modelação de Software no âmbito da licenciatura em Engenharia de Sistemas Informáticos do IPCA.
 
@@ -21,11 +21,14 @@ Este projeto consiste em 7 sprints:
 * **Sprint_06**: [Sprint Desenvolvimento 02]
 * **Sprint_07**: [Sprint Desenvolvimento 03]
 
-# Notas #
+Notas 
+---------------------------------------------------------------------------------
+
 Os diagramas UML foram construídos com a ajuda do sofware [Visual Paradigm](https://www.visual-paradigm.com/)
 
 
-# Contactos:
+Contactos:
+------------------------------------------------------------------------------------
 * Diogo Fernandes(26008) > a26008@alunos.ipca.pt
 * Gonçalo Costa(26024)  > a26024@alunos.ipca.pt
 * Pedro Rei(26013)  > a26013@alunos.ipca.pt
