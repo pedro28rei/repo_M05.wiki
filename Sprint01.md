@@ -32,8 +32,11 @@ Diagrama de Contexto:
 ![Diagrama de contexto](https://cdn.discordapp.com/attachments/1157683511751344148/1159115434746974259/image.png?ex=651eb5de&is=651d645e&hm=0b8377662a05663e52eb0e711c8aff70de873063cbe4f6679218d9ad9d91eaf4&)
 
 
-
-
+Actors:
+-----------------------------------------------------
+*Cliente --
+*Gestor --
+*Profissional --
 
 
 
