@@ -33,7 +33,7 @@ Diagrama de Contexto:
 
 Atores:
 -----------------------------------------------------
-* Cliente > O cliente ao criar a sua conta no website
+* Cliente > O utilizador tem de criar uma conta para poder ter acesso aos serviços e requisitar o que prefere
 * Gestor >
 * Profissional >
 
