@@ -14,8 +14,8 @@ O propósito deste projeto é desenvolver uma solução de software, que tem com
 Este projeto consiste em 7 sprints:
 
 * **Sprint_01**: [Visão do Projeto](https://github.com/pedro28rei/repo_M05/wiki/SP01.VisaoDoProjeto)
-* **Sprint_02**: [Processo de Negócio](https://github.com/pedro28rei/repo_M05/wiki/SP02.ProcessodeNegocio)
-* **Sprint_03**: [Requerimentos]https://github.com/pedro28rei/repo_M05/wiki/SP03.Requerimentos)
+* **Sprint_02**: [Processo de Negócio](https://github.com/pedro28rei/repo_M05/wiki/SP02.ProcessoDeNeg%C3%B3cio)
+* **Sprint_03**: [Requerimentos](https://github.com/pedro28rei/repo_M05/wiki/SP03.Requerimentos)
 * **Sprint_04**: [Arquitetura](https://github.com/pedro28rei/repo_M05/wiki/SP04.Arquitetura)
 * **Sprint_05**: [Sprint Desenvolvimento 01](https://github.com/pedro28rei/repo_M05/wiki/SP05.SprintDesenvolvimento01)
 * **Sprint_06**: [Sprint Desenvolvimento 02](https://github.com/pedro28rei/repo_M05/wiki/SP06.SprintDesenvolvimento02)
