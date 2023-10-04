@@ -29,12 +29,12 @@ Stakeholders:
 
 Diagrama de Contexto:
 -----------------------------------------------------
-![Diagrama de contexto](https://cdn.discordapp.com/attachments/1157683511751344148/1159115434746974259/image.png?ex=651eb5de&is=651d645e&hm=0b8377662a05663e52eb0e711c8aff70de873063cbe4f6679218d9ad9d91eaf4&)
+![Diagrama de contexto]https://media.discordapp.net/attachments/1157683511751344148/1159116977135165450/image.png?ex=651eb74e&is=651d65ce&hm=4588fb9cdc084e9af9926d168b555d0afb2efe5a1b1c06bbac437915226ee26f&=&width=1260&height=662
 
 
-Actors:
+Atores:
 -----------------------------------------------------
-* Cliente >
+* Cliente > O cliente ao criar a sua conta no website
 * Gestor >
 * Profissional >
 
