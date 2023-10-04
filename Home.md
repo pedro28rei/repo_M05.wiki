@@ -16,7 +16,7 @@ Este projeto consiste em 7 sprints:
 * **Sprint_01**: [Visão do Projeto](https://github.com/pedro28rei/repo_M05/wiki/SP01.VisaoDoProjeto)
 * **Sprint_02**: [Processo de Negócio](https://github.com/pedro28rei/repo_M05/wiki/Sprint02)
 * **Sprint_03**: [Requerimentos](https://github.com/pedro28rei/repo_M05/wiki/Sprint03)
-* **Sprint_04**: [Arquitetura](https://github.com/pedro28rei/repo_M05/wiki/Sprint04)
+* **Sprint_04**: [Arquitetura](https://github.com/pedro28rei/repo_M05/wiki/SP04.Arquitetura)
 * **Sprint_05**: [Sprint Desenvolvimento 01](https://github.com/pedro28rei/repo_M05/wiki/SP05.SprintDesenvolvimento01)
 * **Sprint_06**: [Sprint Desenvolvimento 02](https://github.com/pedro28rei/repo_M05/wiki/SP06.SprintDesenvolvimento02)
 * **Sprint_07**: [Sprint Desenvolvimento 03](https://github.com/pedro28rei/repo_M05/wiki/SP07.SprintDesenvolvimento03)
