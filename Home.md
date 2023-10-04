@@ -20,8 +20,8 @@ Este projeto consiste em 7 sprints:
 * **Sprint_06**: [Sprint Desenvolvimento 02]
 * **Sprint_07**: [Sprint Desenvolvimento 03]
 
-# Informação #
-Os diagramas UML foram construídos com a ajuda do [Visual Paradigm](https://www.visual-paradigm.com/)
+# Notas #
+Os diagramas UML foram construídos com a ajuda do sofware [Visual Paradigm](https://www.visual-paradigm.com/)
 
 
 # Contactos:
