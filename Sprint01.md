@@ -34,9 +34,10 @@ O diagrama de contexto, figura a seguir, mostra quem utilizará o sistema e seus
 
 Atores:
 -----------------------------------------------------
-* Cliente > O utilizador tem de criar uma conta para poder ter acesso aos serviços e requisitar o que prefere
-* Gestor >  Faz toda a gestão do processo, não só profissional mas por todo o desenrolar do processo da reparação
-* Profissional > O profissional que irá executar o serviço pretendido pelo cliente
+* Cliente > Representa os utilizadores da aplicação/website, que necessitam de uma reparação na sua habitação, este tem de criar uma conta para poder ter acesso aos serviços e de seguida requisitar aquele que pretende.
+* Gestor >  Representa quem faz toda a gestão do processo, não só profissional mas por todo o desenrolar do processo da reparação, assim como a cobrança e o pagamento ,ao cliente e trabalhador respetivamente.
+* Profissional > Representa o trabalhador que irá executar o serviço pretendido pelo cliente.
+* Sistema > Sistema externo utilizado pela empresa PDG Reparações para todo o aramazenamento de informação e para a autenticação do utilizador.
 
 Componentes:
 -----------------------------------------------------
