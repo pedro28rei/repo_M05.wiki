@@ -34,9 +34,9 @@ Diagrama de Contexto:
 
 Actors:
 -----------------------------------------------------
-*Cliente >
-*Gestor >
-*Profissional >
+* Cliente >
+* Gestor >
+* Profissional >
 
 
 
