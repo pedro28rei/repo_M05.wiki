@@ -34,8 +34,8 @@ Diagrama de Contexto:
 Atores:
 -----------------------------------------------------
 * Cliente > O utilizador tem de criar uma conta para poder ter acesso aos serviços e requisitar o que prefere
-* Gestor >
-* Profissional >
+* Gestor >  Faz toda a gestão do processo, não só profissional mas por todo o desenrolar do processo da reparação
+* Profissional > O profissional que irá executar o serviço pretendido pelo cliente
 
 
 
