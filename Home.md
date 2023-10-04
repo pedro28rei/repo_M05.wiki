@@ -22,13 +22,13 @@ Este projeto consiste em 7 sprints:
 * **Sprint_07**: [Sprint Desenvolvimento 03]
 
 Notas 
----------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------
 
 Os diagramas UML foram construídos com a ajuda do sofware [Visual Paradigm](https://www.visual-paradigm.com/)
 
 
 Contactos:
-------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------
 * Diogo Fernandes(26008) > a26008@alunos.ipca.pt
 * Gonçalo Costa(26024)  > a26024@alunos.ipca.pt
 * Pedro Rei(26013)  > a26013@alunos.ipca.pt
