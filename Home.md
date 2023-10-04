@@ -25,6 +25,6 @@ Os diagramas UML foram construídos com a ajuda do [Visual Paradigm](https://www
 
 
 # Contactos:
-* Diogo Fernandes:
-* Gonçalo Costa:
-* Pedro Rei
+* Diogo Fernandes(26008) -> a26008@alunos.ipca.pt
+* Gonçalo Costa(26024) -> a26024@alunos.ipca.pt
+* Pedro Rei(26013) -> > a26013@alunos.ipca.pt
