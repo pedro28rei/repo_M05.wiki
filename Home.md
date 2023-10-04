@@ -13,7 +13,7 @@ O propósito deste projeto é desenvolver uma solução de software, que tem com
 Este projeto consiste em 7 sprints:
 
 * **Sprint_01**: [Visão do Projeto](https://github.com/pedro28rei/repo_M05/wiki/Sprint01)
-* **Sprint_02**: [Business processes]
+* **Sprint_02**: [Processo de Negócio]
 * **Sprint_03**: [Requerimentos]
 * **Sprint_04**: [Arquitetura]
 * **Sprint_05**: [Sprint Desenvolvimento 01]
