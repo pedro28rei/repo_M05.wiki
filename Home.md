@@ -1,11 +1,12 @@
-* Bem vindos á pagina WIKI de PDG reparações
+* Bem vindos á pagina wiki de PDG Reparações!
 
 
 
-Introdução
+Reparações ao domicílio 
 -----------------------------------------------------
-Nesta pagina WIKI tem como objetivo mostrar  com pormenor o desenvolvimento do nosso projeto para unidade curricular de Analise de Modelação de Software
+O objetivo desta pagina wiki é mostrar  com pormenor o desenvolvimento do nosso projeto para unidade curricular de Análise e Modelação de Software no âmbito da licenciatura em Engenharia de Sistemas Informáticos do IPCA.
 
+![Logotipo da empresa PDG Reparações](https://cdn.discordapp.com/attachments/1157683511751344148/1159069018599194644/Captura_de_ecra_2023-09-30_111614.png?ex=651e8aa4&is=651d3924&hm=929df4c7a604f077ac744c244de3e60c46bde737fa7a8ec180f7105d6b389692&)
 
 Este projeto consiste em 7 sprints:
 
