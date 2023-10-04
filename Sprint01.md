@@ -10,7 +10,7 @@ Milhares de pessoas passam por problemas nas suas habitações, sejam avarias de
 
 
 
-Objetivos e benifícios:
+Objetivos e benefícios:
 -----------------------------------------------------
 Com o nosso software, o cliente poderá usufruir de vários benefícios:
 * Uma procura facilitada de profissionais que necessita;
