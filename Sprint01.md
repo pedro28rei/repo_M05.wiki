@@ -13,13 +13,17 @@ Milhares de pessoas passam por problemas nas suas habitações, sejam avarias de
 Objetivos da empresa:
 -----------------------------------------------------
 Com o nosso software, o cliente poderá usufruir de vários benefícios:
-* Uma procura facilitada de profissionais que necessita
-* Facilitar a comunicação entre trabalhador/cliente
-* Resolução do problema no menor período de tempo possível
+* Uma procura facilitada de profissionais que necessita;
+* Facilitar a comunicação entre trabalhador/cliente;
+* Resolução do problema no menor período de tempo possível;
 
 
+Stakeholders:
+-----------------------------------------------------
 
-
+* Administradores da PDG( presidente e diretores executivos);
+* Trabalhadores(os que se vão registar na aplicação e vão resolver os pedidos dos clientes);
+* Clientes (os que vão utilizar a aplicação para fazer os pedidos);
 
 
 
