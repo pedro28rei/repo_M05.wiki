@@ -3,7 +3,7 @@
 
 
 # Reparações ao domicílio 
------------------------------------------------------
+
 O objetivo desta pagina wiki é mostrar  com pormenor o desenvolvimento do nosso projeto para unidade curricular de Análise e Modelação de Software no âmbito da licenciatura em Engenharia de Sistemas Informáticos do IPCA.
 
 O propósito deste projeto é desenvolver uma solução de software, que tem como base a resolução do problema da necessidade das pessoas em ter em sua casa acesso a todo o tipo de profissionais ao domicilio, com capacidade de reparação nas diversas áreas.
