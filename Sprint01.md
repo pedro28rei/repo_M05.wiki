@@ -37,6 +37,13 @@ Atores:
 * Gestor >  Faz toda a gestão do processo, não só profissional mas por todo o desenrolar do processo da reparação
 * Profissional > O profissional que irá executar o serviço pretendido pelo cliente
 
+Componentes:
+-----------------------------------------------------
+O nosso sistema é constituído por 3 componentes principais.
+* Escolha do tipo de reparação > apresenta os tipos de reparação disponiveis ao cliente. Dentro do tipo de reparação escolhida, são apresentados os profissionais que realizam esse trabalho, onde pode escolher um profissional para o realizar.
+* Gestão do processo de reparação > o gestor recebe relatórios sobre as interações entre os clientes e os profissionais, se necessário pode intervir em certas situações. Regista os pagamentos entre cliente e trabalhador.
+* Receção do pedido de reparação > o trabalhador vai fornecer os dados sobre as reparações que realiza. Depois de um cliente selecionar o profissional, este vai receber os dados sobre a reparação.
+
 
 
 
