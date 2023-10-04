@@ -12,8 +12,10 @@ Milhares de pessoas passam por problemas nas suas habitações, sejam avarias de
 
 Objetivos da empresa:
 -----------------------------------------------------
-Com o nosso software pretendemos acabar com esses problemas, facilitando a procura de profissionais específicos e com experiencia, visto que pelo nosso website e aplicação podem encontrar os melhores profissionais para todas as áreas de reparação habitacional, resolvendo o seu problema com sucesso num curto espaço de tempo.
-
+Com o nosso software, o cliente poderá usufruir de vários benefícios:
+* Uma procura facilitada de profissionais que necessita
+* Facilitar a comunicação entre trabalhador/cliente
+* Resolução do problema no menor período de tempo possível
 
 
 
