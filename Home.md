@@ -2,7 +2,8 @@
 
 
 
-# Reparações ao domicílio #
+Reparações ao domicílio
+---------------------------------------------------------------------
 
 O objetivo desta pagina wiki é mostrar  com pormenor o desenvolvimento do nosso projeto para unidade curricular de Análise e Modelação de Software no âmbito da licenciatura em Engenharia de Sistemas Informáticos do IPCA.
 
