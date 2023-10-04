@@ -29,7 +29,7 @@ Stakeholders:
 
 Diagrama de Contexto:
 -----------------------------------------------------
-![Diagrama de contexto](https://media.discordapp.net/attachments/1157683511751344148/1159118780790739014/image.png?ex=651eb8fc&is=651d677c&hm=5d916450898755573f52a9397a883bcf8ee0ffd2b12fb1f7c79302d0f865eff2&=&width=1251&height=662)
+![Diagrama de Contexto](https://media.discordapp.net/attachments/1157683511751344148/1159119665986031638/image.png?ex=651eb9cf&is=651d684f&hm=fe8dfda105e72e3c883b9a2a91e18e53484c651654d7a302253eb4116f304dbe&=&width=1248&height=662)
 
 Atores:
 -----------------------------------------------------
