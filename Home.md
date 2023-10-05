@@ -27,7 +27,7 @@ Notas:
 Os diagramas UML foram construídos com a ajuda do sofware [Visual Paradigm](https://www.visual-paradigm.com/)
 
 
-Contactos:
+Autores e seus respetivos contactos:
 ------------------------------------------------------------------------------------------------
 * Diogo Fernandes(26008) > a26008@alunos.ipca.pt
 * Gonçalo Costa(26024)  > a26024@alunos.ipca.pt
