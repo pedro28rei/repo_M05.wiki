@@ -9,7 +9,7 @@ O objetivo desta pagina wiki é mostrar  com pormenor o desenvolvimento do nosso
 
 O propósito deste projeto é desenvolver uma solução de software, que tem como base a resolução do problema da necessidade das pessoas em ter em sua casa acesso a todo o tipo de profissionais ao domicilio, com capacidade de reparação nas diversas áreas.
 
-![Logotipo da empresa PDG Reparações](imagens/PDG_logo.png)
+![Logotipo da empresa PDG Reparações]      (imagens/PDG_logo.png)
 
 Este projeto consiste em 7 sprints:
 
