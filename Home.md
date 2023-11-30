@@ -25,6 +25,7 @@ Notas:
 -------------------------------------------------------------------------------------------------
 
 Os diagramas UML foram construídos com a ajuda do sofware [Visual Paradigm](https://www.visual-paradigm.com/)
+Os codigos de HTML foram desenvolvidos e testados na plataforma [W3Schools](https://www.w3schools.com/)
 
 
 Autores e seus respetivos contactos:
